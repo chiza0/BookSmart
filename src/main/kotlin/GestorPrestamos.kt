@@ -68,7 +68,7 @@ object GestorPrestamos{
         }
     }
 
-
+//
 
     fun validarSolicitud(){
         println("\nValidando selección de libros...")
