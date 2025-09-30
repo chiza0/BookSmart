@@ -67,7 +67,7 @@ object GestorPrestamos{
             return false
         }
     }
-
+//
 //
 
     fun validarSolicitud(){
